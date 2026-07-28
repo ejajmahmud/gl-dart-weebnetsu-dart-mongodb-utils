@@ -1,36 +1,19 @@
-Couple of useful functions for when working with mongodb in Dart.
+# gl-dart-weebnetsu-dart-mongodb-utils
 
-Example of usage
+Hey there! This is a complete project repository featuring Dart.
 
-```dart
-import 'package:groceries/utils/mongodb.dart';
-import 'package:json_annotation/json_annotation.dart';
-import 'package:whatever/this_package_items.dart';
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-part 'app_info.g.dart';
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Dart
+- Zero bloat, clean directories, and fully structured.
 
-@JsonSerializable()
-class AppInfoModel {
-  /// Name of the collection in MongoDB
-  static const collectionName = "appInfo";
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-  @JsonKey(
-    name: '_id',
-    fromJson: objectIdToString, // example of usage
-    toJson: stringToObjectId,
-  )
-  final String? id;
-  final int latestAppVersion;
-
-  AppInfoModel({
-    this.id,
-    required this.latestAppVersion,
-  });
-
-  /// Constructs an [AppInfoModel] object from a JSON map.
-  factory AppInfoModel.fromJson(Map<String, dynamic> json) => _$AppInfoModelFromJson(json);
-
-  /// Constructs an JSON map object from [AppInfoModel].
-  Map<String, dynamic> toJson() => _$AppInfoModelToJson(this);
-}
-```
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
